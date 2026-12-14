@@ -446,14 +446,136 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
 }
 .ring-3 { width: 132px; height: 132px; border-color: rgba(255, 179, 168, 0.28); }
 
-.orbit-core {
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 34% 30%, #ffb3a8, var(--accent) 55%, #a3221a);
-  box-shadow: 0 0 34px rgba(239, 68, 56, 0.55), 0 0 90px rgba(239, 68, 56, 0.22);
-  position: relative;
+/* Кристалл, круговая надпись и пиксельный самоцвет в центре орбиты */
+
+.orbit-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
   z-index: 2;
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.orbit-glow {
+  position: absolute;
+  width: 196px;
+  height: 196px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(239, 68, 56, 0.42), rgba(239, 68, 56, 0.14) 44%, transparent 70%);
+  filter: blur(10px);
+  animation: glow-pulse 6.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.orbit-words {
+  position: absolute;
+  width: 228px;
+  height: 228px;
+  animation: spin 46s linear infinite;
+  will-change: transform;
+}
+.orbit-words text {
+  fill: rgba(233, 238, 245, 0.4);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+}
+
+.orbit-crystal {
+  position: relative;
+  width: 96px;
+  height: 122px;
+  transform-style: preserve-3d;
+  animation: crystal-float 7.5s ease-in-out infinite;
+  filter:
+    drop-shadow(0 22px 30px rgba(0, 0, 0, 0.55))
+    drop-shadow(0 0 34px rgba(239, 68, 56, 0.3));
+  will-change: transform;
+}
+
+.orbit-crystal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(50% 0%, 88% 16%, 100% 52%, 72% 100%, 28% 100%, 0% 52%, 12% 16%);
+  background:
+    linear-gradient(148deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 40%),
+    conic-gradient(from 208deg at 52% 44%,
+      #4a5361 0deg,
+      #a98b80 52deg,
+      #2a323f 116deg,
+      #7a5f58 176deg,
+      #333d4b 240deg,
+      #9c7f75 300deg,
+      #4a5361 360deg);
+  opacity: 0.96;
+}
+
+.orbit-crystal::after {
+  content: "";
+  position: absolute;
+  inset: 11% 13% 9%;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  background:
+    linear-gradient(150deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.02) 46%, rgba(239, 68, 56, 0.24));
+  mix-blend-mode: screen;
+  opacity: 0.8;
+}
+
+.crystal-facet {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.cf-1 {
+  clip-path: polygon(50% 0%, 12% 16%, 0% 52%, 50% 46%);
+  background: linear-gradient(105deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 72%);
+  opacity: 0.55;
+}
+.cf-2 {
+  clip-path: polygon(50% 0%, 88% 16%, 100% 52%, 50% 46%);
+  background: linear-gradient(255deg, rgba(239, 68, 56, 0.4), rgba(239, 68, 56, 0) 68%);
+  opacity: 0.6;
+}
+.cf-3 {
+  clip-path: polygon(0% 52%, 50% 46%, 72% 100%, 28% 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.48));
+  opacity: 0.55;
+}
+.cf-4 {
+  clip-path: polygon(100% 52%, 50% 46%, 72% 100%);
+  background: linear-gradient(200deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0) 78%);
+  opacity: 0.4;
+}
+
+.orbit-gem {
+  position: absolute;
+  left: 50%;
+  bottom: 42px;
+  margin-left: 76px;
+  width: 44px;
+  height: 44px;
+  z-index: 2;
+  filter: drop-shadow(0 0 14px rgba(239, 68, 56, 0.55));
+  animation: gem-bob 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.7; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes crystal-float {
+  0%, 100% { transform: translate3d(0, -3px, 0) rotate(-1.6deg); }
+  50% { transform: translate3d(0, 7px, 0) rotate(1.6deg); }
+}
+
+@keyframes gem-bob {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-7px) rotate(3deg); }
 }
 
 .orbit-dot {
@@ -1935,15 +2057,12 @@ h1, h2 { letter-spacing: -0.012em; }
   100% { transform: rotateX(52deg) rotateY(360deg) rotateZ(-360deg); }
 }
 
-.orbit-core {
-  transform: translateZ(34px);
-  animation: core-breathe 5.5s ease-in-out infinite;
+.orbit-stage {
+  transform: translateZ(30px);
+  transform-style: preserve-3d;
 }
 
-@keyframes core-breathe {
-  0%, 100% { transform: translateZ(34px) scale(1); }
-  50% { transform: translateZ(42px) scale(1.04); }
-}
+.orbit-words { transform: translateZ(6px); }
 
 /* --- Наклон карточек (включается через JS на устройствах с мышью) --- */
 
@@ -2018,8 +2137,123 @@ h1, h2 { letter-spacing: -0.012em; }
   .ring-1 { width: 220px; height: 220px; }
   .ring-2 { width: 168px; height: 168px; }
   .ring-3 { width: 120px; height: 120px; }
-  .orbit-core { transform: translateZ(20px); }
+  .orbit-stage { transform: translateZ(18px); }
+  .orbit-words { width: 200px; height: 200px; }
+  .orbit-crystal { width: 82px; height: 104px; }
+  .orbit-glow { width: 158px; height: 158px; }
+  .orbit-gem { left: 50%; margin-left: 62px; bottom: 20px; width: 36px; height: 36px; }
   .orbit-card { transition: none; }
+}
+
+@media (max-width: 380px) {
+  .orbit-gem { display: none; }
+}
+
+/* ============================================================
+   КИНЕМАТОГРАФИЧЕСКИЙ СЛОЙ: пословное появление заголовков,
+   счётчики, магнитные кнопки и занавес между страницами
+   ============================================================ */
+
+/* --- Кинетический заголовок --- */
+
+.kinetic .word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+
+.kinetic .word-inner {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 118%, 0) rotate(4deg);
+  transform-origin: 0 100%;
+  transition:
+    transform 0.9s cubic-bezier(0.19, 1, 0.22, 1),
+    opacity 0.45s ease;
+  transition-delay: calc(var(--i, 0) * 55ms);
+  will-change: transform;
+}
+
+.kinetic.words-in .word-inner {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) rotate(0deg);
+}
+
+/* --- Магнитные кнопки (смещение задаёт JS) --- */
+
+.btn {
+  will-change: transform;
+}
+
+/* --- Полировка карточек галереи --- */
+
+.shot-caption {
+  opacity: 0.88;
+  transform: translateY(4px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.shot:hover .shot-caption,
+.shot:focus-visible .shot-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Занавес между страницами --- */
+
+.page-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(680px 480px at 50% 38%, rgba(239, 68, 56, 0.12), transparent 70%),
+    var(--bg);
+  transform: translateY(0);
+  animation: veil-lift 0.85s cubic-bezier(0.76, 0, 0.24, 1) 0.06s forwards;
+  pointer-events: none;
+  will-change: transform;
+}
+.page-veil span {
+  font-family: var(--serif);
+  font-size: clamp(20px, 3vw, 30px);
+  letter-spacing: 0.08em;
+  color: var(--text);
+  opacity: 0.32;
+}
+.page-veil.is-leaving {
+  pointer-events: auto;
+  animation: veil-drop 0.5s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+@keyframes veil-lift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-101%); }
+}
+@keyframes veil-drop {
+  from { transform: translateY(-101%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kinetic .word-inner {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .kinetic .word {
+    overflow: visible;
+  }
+  .page-veil { display: none; }
+  .orbit-words,
+  .orbit-glow,
+  .orbit-crystal,
+  .orbit-gem {
+    animation: none;
+  }
+  .orbit-crystal, .orbit-gem { transform: none; }
 }
 
 

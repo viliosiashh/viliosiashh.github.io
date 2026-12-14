@@ -64,6 +64,16 @@ python -m http.server 8080
 
 Затем откройте `http://localhost:8080`.
 
+## Где опубликован
+
+Сайт уже выложен на GitHub Pages:
+
+- **https://viliosiashh.github.io/**
+- Статья: https://viliosiashh.github.io/article-women-in-science.html
+- Исходники: https://github.com/viliosiashh/viliosiashh.github.io
+
+Обновление: замените файлы в репозитории `viliosiashh/viliosiashh.github.io` (ветка `main`, корень) — GitHub Pages пересоберёт сайт автоматически.
+
 ## Как выложить бесплатно
 
 **GitHub Pages**
@@ -72,6 +82,8 @@ python -m http.server 8080
 2. Загрузите туда содержимое папки `grannit-site` (не саму папку).
 3. Settings → Pages → Source: `Deploy from a branch`, ветка `main`, папка `/ (root)`.
 4. Через минуту сайт будет на `https://<логин>.github.io/grannit-site/`.
+
+Для адреса без подпапки (`https://<логин>.github.io/`) репозиторий должен называться `<логин>.github.io`.
 
 **Другие бесплатные варианты:** Netlify Drop (перетащить папку), Cloudflare Pages, Vercel.
 

@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ГраННит — научное студенческое общество НБК</title>
+  <meta name="description" content="Научное студенческое общество «ГраННит» Нижегородского бизнес-колледжа: исследования, фестивали и конкурсы, научные статьи и проект «Женский вклад в мировую науку».">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ГраННит — научное студенческое общество НБК">
+  <meta property="og:description" content="Команда обучающихся Нижегородского бизнес-колледжа: исследования, конкурсы, статьи и научпоп.">
+  <meta name="theme-color" content="#0b1016">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Научное студенческое общество «ГраННит»",
+    "alternateName": "ГРАННИТ",
+    "description": "Научное студенческое общество Нижегородского бизнес-колледжа: гуманитарные науки, туризм и география, физика и химия, информационные технологии.",
+    "foundingDate": "2025-04-16",
+    "url": "https://vk.ru/grannit_nbk",
+    "sameAs": [
+      "https://t.me/grannit_nbk",
+      "https://vk.ru/grannit_nbk"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <!-- Иконки (спрайт) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M4 12.5l4.5 4.5L20 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="M21 3 10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8 21 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-atom" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2.6" fill="currentColor"/>
+      <ellipse cx="12" cy="12" rx="9" ry="3.8" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-28 12 12)"/>
+      <ellipse cx="12" cy="12" rx="9" ry="3.8" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55" transform="rotate(52 12 12)"/>
+    </symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24">
+      <path d="M9 3h6M10 3v5.2L5.6 17a3 3 0 002.7 4h7.4a3 3 0 002.7-4L14 8.2V3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7.4 15h9.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24">
+      <rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="10" y="10" width="4" height="4" rx="1" fill="currentColor"/>
+      <path d="M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-dna" viewBox="0 0 24 24">
+      <path d="M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M9.2 7h5.6M9.2 11.5h5.6M9.2 16h5.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <path d="M20 4C10 4 4 8.5 4 15.5c0 2 .8 3.6 2 4.5C9 14 14 10.5 20 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M4.5 20C7 14.5 11.5 10 17 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24">
+      <path d="M4 10.5v3a2 2 0 002 2h2l8 4V4.5l-8 4H6a2 2 0 00-2 2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M18.5 9.5a4 4 0 010 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M3.5 20c0-3.2 2.5-5.5 5.5-5.5s5.5 2.3 5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M15.5 5.2a3.2 3.2 0 010 5.9M17.5 14.8c2 .7 3.3 2.4 3.3 4.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 3l2.6 5.7 6.2.7-4.6 4.2 1.3 6.1L12 16.8 6.5 19.7l1.3-6.1L3.2 9.4l6.2-.7L12 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ГраННит — на главную">
+        <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="28" height="42">
+        <span class="brand-text">
+          <strong>ГраННит</strong>
+          <small>НСО Нижегородского бизнес-колледжа</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#activities">Направления</a>
+        <a href="#project">Проект</a>
+        <a href="#events">События</a>
+        <a href="#team">Команда</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#join">Вступить</a>
+      </nav>
+
+      <a class="btn btn-accent header-cta" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">
+        Telegram
+        <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="shard shard-1"></span>
+        <span class="shard shard-2"></span>
+        <span class="shard shard-3"></span>
+        <span class="shard shard-4"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Научное студенческое общество · НБК</p>
+          <h1 class="reveal">Гранит науки<br>становится <span class="hl">ближе</span></h1>
+          <p class="lead reveal">«ГраННит» — интенсивно развивающаяся команда обучающихся Нижегородского бизнес-колледжа. Под руководством опытных наставников мы штурмуем фестивали и конкурсы, совершенствуем компетенции и грызём гранит науки.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-accent" href="https://forms.yandex.ru/u/67ebe8ed068ff0ef25b5b33b/" target="_blank" rel="noopener">
+              Подать заявку
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#project">Наш проект</a>
+          </div>
+          <p class="hero-note reveal">Студенты НБК. Открыто для новых участников.</p>
+
+          <ul class="hero-stats reveal" aria-label="Сообщество в цифрах">
+            <li><strong>93</strong><span>участника во ВКонтакте</span></li>
+            <li><strong>4</strong><span>научных направления</span></li>
+            <li><strong>2</strong><span>сезона «СтудактивНО»</span></li>
+            <li><strong>1</strong><span>научная конференция в НБК</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbit-card">
+            <div class="orbit" aria-hidden="true">
+              <span class="orbit-tag t-left">Fig. 01</span>
+              <span class="orbit-tag t-right">56.3269° N · 44.0059° E</span>
+              <span class="orbit-ring ring-1"><i class="electron"></i></span>
+              <span class="orbit-ring ring-2"><i class="electron"></i></span>
+              <span class="orbit-ring ring-3"><i class="electron"></i></span>
+              <span class="orbit-core"></span>
+              <span class="orbit-dot dot-1"></span>
+              <span class="orbit-dot dot-2"></span>
+              <span class="orbit-dot dot-3"></span>
+            </div>
+            <div class="orbit-card-body">
+              <p class="mini-label">Что внутри</p>
+              <ul class="mini-list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Фестивали и конкурсы</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Исследовательские работы</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Опытные наставники</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Статьи и научпоп</li>
+              </ul>
+              <a class="text-link" href="#join">Хочу в команду <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-formula" aria-hidden="true">
+        <span>E = mc²</span>
+        <span>λ = h / p</span>
+        <span>PV = nRT</span>
+        <span>F = G·m₁m₂ / r²</span>
+      </p>
+    </section>
+
+    <div class="axis-strip" aria-hidden="true">
+      <div class="container axis-strip-inner">
+        <span><b>НСО</b> «ГраННит»</span>
+        <i></i>
+        <span>Гуманитарные науки</span>
+        <i></i>
+        <span>Туризм и география</span>
+        <i></i>
+        <span>Физика и химия</span>
+        <i></i>
+        <span>Информационные технологии</span>
+        <i></i>
+        <span>с 16.04.2025</span>
+      </div>
+    </div>
+
+    <!-- О НАС -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="sec-index">01</span>О нас</p>
+          <h2>Команда, которая грызёт гранит науки</h2>
+          <p class="lead">«ГраННит» — научное студенческое общество Нижегородского бизнес-колледжа. Мы превращаем интерес к науке в исследования, тексты, презентации и уверенные выступления на конкурсах.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>Под руководством опытных наставников молодые и креативные исследователи штурмуют различные фестивали и конкурсы, постоянно совершенствуя свои компетенции.</p>
+            <p>Мы не ждём идеальных условий: выбираем тему, собираем материал, готовим защиту и едем представлять колледж. По дороге учимся работать с источниками, данными и аудиторией — и помогаем друг другу не бросить начатое.</p>
+            <p>Наше сообщество растёт: во <a class="text-link about-link" href="https://vk.ru/grannit_nbk" target="_blank" rel="noopener">ВКонтакте</a> уже 93 участника — студенты и преподаватели НБК. Там же публикуем анонсы, фото с мероприятий и итоги конкурсов.</p>
+            <ul class="about-points">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span><strong>Наставники рядом.</strong> Помогают выбрать тему, выстроить структуру и не утонуть в материале.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span><strong>Конкурсы и фестивали.</strong> Готовим заявки, доклады и защиты, выезжаем представлять колледж.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-megaphone"/></svg><span><strong>Портфолио и опыт.</strong> Каждый проект — это текст, выступление и строчка, которую не стыдно показать.</span></li>
+            </ul>
+          </div>
+
+          <aside class="side-card reveal" aria-label="Кому подойдёт общество">
+            <p class="mini-label">Кому подойдёт</p>
+            <ul class="side-list">
+              <li>Студентам НБК, которым интересна наука</li>
+              <li>Тем, кто хочет попробовать себя в конкурсах</li>
+              <li>Тем, кто любит исследования и тексты</li>
+              <li>Тем, кто хочет научиться выступать и защищать проекты</li>
+            </ul>
+            <div class="side-card-foot">
+              <span>Не знаете, с чего начать?</span>
+              <a class="text-link" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">Спросить в Telegram <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="#i-flask"/></svg>
+            <h3>Исследования</h3>
+            <p>Выбираем тему, собираем материал и доводим работу до результата — доклада, статьи или проекта.</p>
+          </article>
+          <article class="feature reveal">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="#i-star"/></svg>
+            <h3>Конкурсы и фестивали</h3>
+            <p>Готовим заявки, презентации и защиты, тренируемся отвечать на вопросы жюри.</p>
+          </article>
+          <article class="feature reveal">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <h3>Наставничество</h3>
+            <p>Опытные наставники и старшие участники помогают новичкам включиться в работу.</p>
+          </article>
+          <article class="feature reveal">
+            <svg class="icon feature-icon" aria-hidden="true"><use href="#i-megaphone"/></svg>
+            <h3>Научпоп</h3>
+            <p>Пишем тексты, собираем карточки и рассказываем о науке понятным языком.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЧЕМ ЗАНИМАЕМСЯ -->
+    <section class="section section-alt" id="activities">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="sec-index">02</span>Чем занимаемся</p>
+          <h2>Направления, с которыми работаем</h2>
+          <p class="lead">С момента создания в апреле 2025 года «ГраННит» ведёт набор по четырём направлениям. Внутри каждого — исследования, статьи, доклады и выезды на мероприятия. Ниже — четыре официальных направления и две практические линии, которые команда ведёт вместе.</p>
+        </div>
+
+        <div class="direction-grid">
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <h3>Гуманитарные науки</h3>
+            <p>История, обществознание, филология: работа с источниками, доклады и статьи.</p>
+          </article>
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+            <h3>Туризм и география</h3>
+            <p>Краеведение, маршруты и проекты о родном крае — от идеи до презентации.</p>
+          </article>
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg>
+            <h3>Физика и химия</h3>
+            <p>Эксперименты, олимпиады и выездные лекции: «День физики», «Научный Хаб».</p>
+          </article>
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>
+            <h3>Информационные технологии</h3>
+            <p>Цифровые проекты, работа с данными, медиа и оформление исследований.</p>
+          </article>
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-megaphone"/></svg>
+            <h3>Научные статьи и научпоп</h3>
+            <p>Учимся писать, редактировать и объяснять сложное понятным языком.</p>
+          </article>
+          <article class="direction reveal">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <h3>Конференции и защиты</h3>
+            <p>Готовим доклады, презентации и публичные выступления — включая конференцию в НБК.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРОЕКТ -->
+    <section class="section project" id="project">
+      <div class="container">
+        <div class="project-panel reveal">
+          <div class="project-copy">
+            <p class="eyebrow"><span class="sec-index">03</span>Проект</p>
+            <h2>Женский вклад<br>в мировую науку</h2>
+            <p class="lead">Шесть историй о женщинах, без которых трудно представить математику, физику, химию и астрономию. Мы собрали биографии, открытия и изобретения — от дифференциальных уравнений до координатных детекторов частиц.</p>
+            <div class="project-meta">
+              <span><strong>6</strong> историй</span>
+              <span><strong>1897—2019</strong> годы жизни героинь</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-accent" href="article-women-in-science.html">
+                Читать материал
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">Обсудить в Telegram</a>
+            </div>
+          </div>
+
+          <div class="project-visual" aria-hidden="true">
+            <div class="portrait-card pc-1"><span>КЛ</span><small>1897—1956</small></div>
+            <div class="portrait-card pc-2"><span>ЕЛ</span><small>1905—1997</small></div>
+            <div class="portrait-card pc-3"><span>ТА</span><small>1918—2011</small></div>
+            <div class="project-badge">6</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СОБЫТИЯ -->
+    <section class="section section-alt" id="events">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow"><span class="sec-index">04</span>События и достижения</p>
+            <h2>Что у нас уже было</h2>
+            <p class="lead">Конференции, экскурсии, фестивали и конкурсы — короткая хроника сообщества по публикациям ВКонтакте.</p>
+          </div>
+          <a class="text-link" href="https://vk.ru/grannit_nbk" target="_blank" rel="noopener">Все события во ВКонтакте <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <ol class="timeline">
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-11-24">24 ноября 2026</time>
+              <span class="tag">Церемония</span>
+            </div>
+            <div class="event-body">
+              <h3>«СтудактивНО 2026»: номинация «Учёный Студактив»</h3>
+              <p>НСО «ГраННит» и Нижегородский бизнес-колледж — участники Церемонии награждения студенческих сообществ Нижегородской области. В прошлом сезоне команда впервые выступала в номинации «Студактив и наука».</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-09-04">4 сентября 2026</time>
+              <span class="tag">Ярмарка</span>
+            </div>
+            <div class="event-body">
+              <h3>Ярмарка студенческих сообществ Нижегородской области</h3>
+              <p>Второй год подряд делегация НБК работала на своей локации. Под руководством преподавателя Елены Андреевны Дубик был представлен проект «ПромЭкскурсовод».</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-08-28">28 августа 2026</time>
+              <span class="tag">Лекция</span>
+            </div>
+            <div class="event-body">
+              <h3>Лекция Алексея Водовозова в Парке науки ННГУ</h3>
+              <p>Участница сообщества Екатерина Домнина побывала на лекции «Откуда в медицине берутся научные данные» — о том, как проверяют медицинские исследования и откуда берётся доказательная база.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-05-21">21 мая 2026</time>
+              <span class="tag">Конференция</span>
+            </div>
+            <div class="event-body">
+              <h3>Первая научная конференция на площадке НБК</h3>
+              <p>В конференции участвовали студенты и преподаватели колледжа, а также гости из вузов и ссузов Нижнего Новгорода и других регионов. Прозвучали доклады по науке, экономике и туризму.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-03-17">17 марта 2026</time>
+              <span class="tag">Экскурсия</span>
+            </div>
+            <div class="event-body">
+              <h3>Обсерватория и планетарий Мининского университета</h3>
+              <p>Первая поездка делегации НБК в нижегородский вуз: наблюдения в телескоп (удалось увидеть Юпитер со спутниками), знакомство с учебным планетарием и историей астрономии.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2026-01-27">27 января 2026</time>
+              <span class="tag">Акция</span>
+            </div>
+            <div class="event-body">
+              <h3>Всероссийская акция «Блокадный хлеб»</h3>
+              <p>Екатерина Домнина приняла участие в акции в НГТУ им. Алексеева, посвящённой 82-й годовщине полного освобождения Ленинграда от блокады.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2025-11-25">25 ноября 2025</time>
+              <span class="tag">Финал</span>
+            </div>
+            <div class="event-body">
+              <h3>Финалисты «СтудактивНО 2025»</h3>
+              <p>Первое представление сообщества на областной церемонии — номинация «Студактив и наука» направления «Наука и технологии „Дерзай и открывай!“». Выход в финал стал большим результатом для нового объединения.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2025-09-06">6 сентября 2025</time>
+              <span class="tag">Фестиваль</span>
+            </div>
+            <div class="event-body">
+              <h3>42-й научно-популярный фестиваль</h3>
+              <p>Команда работала на площадке Парка науки, который отмечал 10-летие: лекции и встречи с исследователями Нижнего Новгорода и области.</p>
+            </div>
+          </li>
+
+          <li class="event reveal">
+            <div class="event-date">
+              <time datetime="2025-04-16">16 апреля 2025</time>
+              <span class="tag">Старт</span>
+            </div>
+            <div class="event-body">
+              <h3>Создание НСО «ГраННит»</h3>
+              <p>Нижегородский бизнес-колледж объявил о создании научного студенческого общества и открыл набор по четырём направлениям: гуманитарные науки, туризм и география, физика и химия, информационные технологии.</p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="section-note reveal">Хотите, чтобы о вашем событии узнали? <a class="text-link" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">Напишите в Telegram <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- КОМАНДА -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="sec-index">05</span>Команда</p>
+          <h2>Люди, которые всё это держат</h2>
+          <p class="lead">Куратор и руководители студенческого сообщества.</p>
+        </div>
+
+        <div class="team-grid team-grid-3">
+          <article class="person reveal">
+            <div class="avatar" data-initials="ОХ" aria-hidden="true"></div>
+            <h3>Олег Алексеевич Хитрюк</h3>
+            <p class="role">Куратор</p>
+            <p class="person-note">Преподаватель НБК. Участник программы «Лидеры образования. Нижегородская область» и проекта «Научный Хаб».</p>
+          </article>
+          <article class="person reveal">
+            <div class="avatar" data-initials="ЕД" aria-hidden="true"></div>
+            <h3>Екатерина Домнина</h3>
+            <p class="role">Руководитель</p>
+            <p class="person-note">Студентка группы Л24. «Школа поискового командира», «День физики», конференция НБК.</p>
+          </article>
+          <article class="person reveal">
+            <div class="avatar" data-initials="МБ" aria-hidden="true"></div>
+            <h3>Мария Борисова</h3>
+            <p class="role">Руководитель</p>
+            <p class="person-note">Участница Ярмарки студенческих сообществ — 2025, помогает с командой и проектами.</p>
+          </article>
+        </div>
+
+        <p class="team-note reveal">Хотите присоединиться к команде? <a class="text-link" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">Напишите в Telegram <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow"><span class="sec-index">06</span>Галерея</p>
+            <h2>Живая наука</h2>
+          </div>
+          <p class="gallery-hint">Нажмите на фото, чтобы увеличить</p>
+        </div>
+
+        <!-- Фотографии — из официальной группы «ГраННит» во ВКонтакте -->
+        <div class="gallery-grid">
+          <button class="shot reveal" type="button" data-lightbox data-caption="Научная конференция в НБК, май 2026">
+            <img src="assets/img/real/conference-1.jpg" alt="Участницы НСО «ГраННит» на научной конференции в НБК" loading="lazy" width="1280" height="853">
+            <span class="shot-caption">Конференция в НБК</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Доклады на первой научной конференции НБК">
+            <img src="assets/img/real/conference-2.jpg" alt="Участники конференции в холле колледжа" loading="lazy" width="1280" height="853">
+            <span class="shot-caption">Доклады и защита</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Церемония «СтудактивНО 2026»">
+            <img src="assets/img/real/studaktivno-2026.jpg" alt="Афиша участия НСО «ГраННит» в церемонии «СтудактивНО 2026»" loading="lazy" width="1080" height="836">
+            <span class="shot-caption">«СтудактивНО 2026»</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Ярмарка студенческих сообществ Нижегородской области — 2026">
+            <img src="assets/img/real/fair-2026.jpg" alt="Делегация НБК на ярмарке студенческих сообществ" loading="lazy" width="1080" height="721">
+            <span class="shot-caption">Ярмарка сообществ</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Обсерватория Мининского университета, март 2026">
+            <img src="assets/img/real/observatory-1.jpg" alt="Экскурсия в обсерваторию Мининского университета" loading="lazy" width="1280" height="853">
+            <span class="shot-caption">Обсерватория</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Учебный планетарий Мининского университета">
+            <img src="assets/img/real/observatory-2.jpg" alt="Студенты в учебном планетарии" loading="lazy" width="1280" height="853">
+            <span class="shot-caption">Планетарий</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="День физики в Университете Лобачевского, сентябрь 2025">
+            <img src="assets/img/real/physics-day.jpg" alt="Участница «ГраННита» на Дне физики" loading="lazy" width="1280" height="853">
+            <span class="shot-caption">День физики</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Лекция Алексея Водовозова в Парке науки ННГУ">
+            <img src="assets/img/real/vodovozov.jpg" alt="Лекция о научных данных в медицине" loading="lazy" width="1280" height="744">
+            <span class="shot-caption">Парк науки ННГУ</span>
+          </button>
+          <button class="shot reveal" type="button" data-lightbox data-caption="Школа поискового командира, сентябрь 2026">
+            <img src="assets/img/real/school-commander.jpg" alt="Участница сообщества в Школе поискового командира" loading="lazy" width="1080" height="699">
+            <span class="shot-caption">Школа командира</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК ВСТУПИТЬ -->
+    <section class="section join" id="join">
+      <div class="container">
+        <div class="join-panel reveal">
+          <div class="join-copy">
+            <p class="eyebrow"><span class="sec-index">07</span>Как вступить</p>
+            <h2>Три шага, без бюрократии</h2>
+            <p class="lead">Учитесь в Нижегородском бизнес-колледже и хотите попробовать? Напишите нам — расскажем, чем занимаемся сейчас и как включиться.</p>
+
+            <ol class="steps">
+              <li>
+                <span class="step-num">01</span>
+                <div><h3>Напишите в Telegram</h3><p>Пара слов о себе и о том, что интересно.</p></div>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <div><h3>Приходите на встречу</h3><p>Познакомимся и покажем текущие проекты.</p></div>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <div><h3>Выберите проект</h3><p>Найдём наставника и поможем включиться в работу.</p></div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="join-card">
+            <p class="mini-label">Оставить заявку</p>
+            <a class="btn btn-accent btn-wide" href="https://forms.yandex.ru/u/67ebe8ed068ff0ef25b5b33b/" target="_blank" rel="noopener">
+              Заполнить форму
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-wide" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">
+              Написать в Telegram
+              <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+            </a>
+            <p class="join-note">Заявка — через форму Яндекс. Формы или сообщением в Telegram: команда ответит и подскажет, с чего начать.</p>
+
+            <a class="vk-card" href="https://vk.ru/grannit_nbk" target="_blank" rel="noopener">
+              <img class="vk-avatar" src="assets/img/real/community-avatar.jpg" alt="" width="52" height="52" loading="lazy">
+              <span class="vk-text">
+                <strong>ГРАННИТ</strong>
+                <span>93 участника · ВКонтакте</span>
+              </span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+
+            <div class="join-links">
+              <a class="text-link" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">t.me/grannit_nbk</a>
+              <a class="text-link" href="https://vk.ru/grannit_nbk" target="_blank" rel="noopener">vk.ru/grannit_nbk</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="ГраННит — наверх">
+          <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="28" height="42">
+          <span class="brand-text"><strong>ГраННит</strong><small>НСО Нижегородского бизнес-колледжа</small></span>
+        </a>
+        <p>Гранит науки — вместе. Нижний Новгород.</p>
+        <p class="footer-meta">56.3269° N · 44.0059° E · с 16.04.2025</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#about">О нас</a>
+        <a href="#activities">Направления</a>
+        <a href="#events">События</a>
+        <a href="#team">Команда</a>
+        <a href="#gallery">Галерея</a>
+        <a href="article-women-in-science.html">Статья</a>
+      </nav>
+
+      <div class="footer-contact">
+        <a class="btn btn-ghost btn-small" href="https://t.me/grannit_nbk" target="_blank" rel="noopener">
+          Telegram
+          <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+        </a>
+        <a class="text-link footer-vk" href="https://vk.ru/grannit_nbk" target="_blank" rel="noopener">ВКонтакте</a>
+        <p>© <span id="year">2026</span> НСО «ГраННит»</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения" hidden>
+    <button class="lightbox-close" id="lbClose" type="button" aria-label="Закрыть">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <button class="lightbox-nav lb-prev" id="lbPrev" type="button" aria-label="Предыдущее изображение">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lbImage" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lb-next" id="lbNext" type="button" aria-label="Следующее изображение">›</button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+/* ============================================================
+   ГраННит — страница статьи «Женский вклад в мировую науку»
+   Дополняет style.css, не заменяет его.
+   ============================================================ */
+
+/* ---------- Хлебные крошки ---------- */
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.breadcrumbs a { transition: color 0.2s ease; }
+.breadcrumbs a:hover { color: var(--accent); }
+.breadcrumbs span[aria-current] { color: #cdd7e2; }
+
+/* ---------- Обложка статьи ---------- */
+
+.article-hero {
+  position: relative;
+  padding: calc(var(--header-h) + 56px) 0 56px;
+  overflow: hidden;
+}
+.article-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(760px 420px at 82% 4%, rgba(239, 68, 56, 0.14), transparent 68%),
+    radial-gradient(620px 360px at 4% 92%, rgba(247, 198, 107, 0.07), transparent 70%);
+}
+.article-hero .container { position: relative; z-index: 1; }
+
+.article-hero h1 {
+  margin: 22px 0 20px;
+  font-size: clamp(2.2rem, 5.2vw, 4rem);
+  line-height: 1.02;
+  max-width: 17ch;
+}
+.article-hero .lead { max-width: 62ch; }
+
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.article-meta span { display: inline-flex; align-items: center; gap: 8px; }
+.article-meta span::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* ---------- Сетка: содержание + текст ---------- */
+
+.article-wrap { padding: 0 0 clamp(72px, 9vw, 110px); }
+
+.article-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 64px);
+  align-items: start;
+}
+
+.article-toc {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.02);
+}
+.article-toc .mini-label { margin-bottom: 14px; }
+
+.article-toc ol { display: grid; gap: 2px; counter-reset: toc; }
+.article-toc li { counter-increment: toc; }
+.article-toc a {
+  display: flex;
+  gap: 10px;
+  padding: 8px 8px;
+  margin-inline: -8px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #c2ccd8;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.article-toc a::before {
+  content: "0" counter(toc);
+  font-family: var(--serif);
+  font-size: 12px;
+  color: var(--accent);
+  opacity: 0.85;
+  flex: none;
+  padding-top: 1px;
+}
+.article-toc a:hover { background: rgba(239, 68, 56, 0.08); color: var(--text); }
+
+.article-toc .btn { margin-top: 18px; }
+
+/* ---------- Текст статьи ---------- */
+
+.article-body { min-width: 0; }
+
+.article-body > p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.75;
+}
+.article-body > p + p { margin-top: 16px; }
+
+.article-intro {
+  font-size: 19px !important;
+  color: #d5dde7 !important;
+  line-height: 1.7 !important;
+}
+
+.article-rule {
+  height: 1px;
+  margin: 40px 0;
+  border: 0;
+  background: linear-gradient(90deg, var(--accent), transparent 70%);
+  opacity: 0.45;
+}
+
+/* ---------- Карточка героини ---------- */
+
+.scientist {
+  position: relative;
+  margin-top: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 36px);
+  background:
+    radial-gradient(320px 200px at 100% 0%, var(--sci-glow, rgba(239, 68, 56, 0.08)), transparent 70%),
+    rgba(255, 255, 255, 0.018);
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.scientist:hover { transform: translateY(-3px); border-color: var(--sci-line, rgba(239, 68, 56, 0.3)); }
+
+.scientist + .scientist { margin-top: 18px; }
+
+.sci-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.sci-portrait {
+  position: relative;
+  flex: none;
+  width: 74px;
+  height: 74px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--sci-line, rgba(239, 68, 56, 0.4));
+  background: var(--sci-portrait, linear-gradient(150deg, #ef4438, #7d1810));
+  color: var(--sci-portrait-ink, #fff6f4);
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 12px 28px var(--sci-shadow, rgba(239, 68, 56, 0.22));
+}
+.sci-portrait::before { content: attr(data-initials); }
+.sci-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.sci-index {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sci-accent, var(--accent));
+  margin-bottom: 6px;
+}
+.sci-head h2 {
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.sci-years {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.scientist p {
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.72;
+}
+.scientist p + p { margin-top: 12px; }
+.scientist p strong { color: #dbe3ec; font-weight: 650; }
+
+.sci-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+}
+.sci-facts li {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--sci-accent, var(--accent));
+  border: 1px solid var(--sci-line, rgba(239, 68, 56, 0.28));
+  background: var(--sci-glow, rgba(239, 68, 56, 0.07));
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+/* Цветовые варианты из исходной подборки: жёлтый, красный, фиолетовый */
+
+.sci-yellow {
+  --sci-accent: #f2c14e;
+  --sci-line: rgba(242, 193, 78, 0.32);
+  --sci-glow: rgba(242, 193, 78, 0.09);
+  --sci-shadow: rgba(242, 193, 78, 0.2);
+  --sci-portrait: linear-gradient(150deg, #f7d27a, #a8791b);
+  --sci-portrait-ink: #2a1d02;
+}
+.sci-red {
+  --sci-accent: #ff6154;
+  --sci-line: rgba(239, 68, 56, 0.36);
+  --sci-glow: rgba(239, 68, 56, 0.1);
+  --sci-shadow: rgba(239, 68, 56, 0.24);
+  --sci-portrait: linear-gradient(150deg, #ff7a6b, #8f1d14);
+}
+.sci-purple {
+  --sci-accent: #b7a2ff;
+  --sci-line: rgba(167, 139, 250, 0.34);
+  --sci-glow: rgba(167, 139, 250, 0.1);
+  --sci-shadow: rgba(167, 139, 250, 0.22);
+  --sci-portrait: linear-gradient(150deg, #c4b2ff, #5b3fa8);
+}
+
+/* ---------- Финальный призыв ---------- */
+
+.article-cta {
+  position: relative;
+  margin-top: 48px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(26px, 4vw, 40px);
+  background:
+    radial-gradient(420px 240px at 100% 0%, rgba(239, 68, 56, 0.16), transparent 70%),
+    var(--surface);
+  overflow: hidden;
+}
+.article-cta h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  margin-bottom: 12px;
+}
+.article-cta p { color: var(--muted); font-size: 15px; max-width: 58ch; }
+.article-cta .btn { margin-top: 22px; }
+
+.article-note {
+  margin-top: 26px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+/* ---------- Подсветка активного пункта меню ---------- */
+
+.nav a[aria-current="page"] { color: var(--text); }
+.nav a[aria-current="page"]::after { transform: scaleX(1); }
+
+/* ---------- Адаптив ---------- */
+
+@media (max-width: 980px) {
+  .article-layout { grid-template-columns: 1fr; }
+  .article-toc { position: static; order: -1; }
+  .article-toc ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 18px;
+  }
+  .article-toc .btn { width: 100%; }
+}
+
+@media (max-width: 640px) {
+  .article-hero { padding-top: calc(var(--header-h) + 36px); padding-bottom: 40px; }
+  .article-hero h1 { max-width: none; }
+  .article-toc ol { grid-template-columns: 1fr; }
+  .sci-head { gap: 14px; }
+  .sci-portrait { width: 60px; height: 60px; font-size: 20px; }
+  .scientist p { font-size: 15px; }
+  .article-body > p { font-size: 16px; }
+  .article-intro { font-size: 17px !important; }
+}
